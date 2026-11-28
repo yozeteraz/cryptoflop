@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-11-28T12:41:43.582257+00:00",
+  "fetched_at": "2026-11-28T20:44:05.281481+00:00",
   "header_label": "sobota, 28 listopada",
   "assets": [
     {
       "key": "btc",
       "name": "BTC",
       "sub": "Bitcoin",
-      "price": "$59 190",
-      "price_change_24h": -3.8,
-      "opp": 95,
+      "price": "$59 244",
+      "price_change_24h": -0.9,
+      "opp": 94,
       "opp_30d": [
         60,
         60,
@@ -39,14 +39,14 @@
         94,
         93,
         94,
-        95
+        94
       ],
       "verdict": {
         "decision": "TAK",
         "level": "okazja",
         "word": "AKUMULUJ",
         "sublabel": "okno otwarte od 15 dni — akumuluj wg planu",
-        "opp": 95,
+        "opp": 94,
         "fng": 10,
         "headline": "Rynek od kilku dni jest w strachu i BTC pozostaje tani — okno zakupowe jest otwarte już 15 dni. Dla DCA to dobry okres na zakupy zgodnie z planem, bez pośpiechu i bez zwiększania kwot.",
         "signals": [
@@ -63,7 +63,7 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-24,0% przez miesiąc — kupujesz taniej niż miesiąc temu"
+            "text": "-23,9% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
@@ -75,7 +75,7 @@
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-24,0%/30d · taniej niż miesiąc temu"
+            "text": "-23,9%/30d · taniej niż miesiąc temu"
           }
         ]
       },
@@ -94,7 +94,7 @@
           {
             "name": "Wolumen",
             "delta": 2,
-            "note": "Ruch w dół bez wolumenu (-25% vs 30d) — słabe potwierdzenie",
+            "note": "Ruch w dół bez wolumenu (-54% vs 30d) — słabe potwierdzenie",
             "structural": false
           },
           {
@@ -122,8 +122,8 @@
       "key": "bnb",
       "name": "BNB",
       "sub": "Binance Coin",
-      "price": "$549",
-      "price_change_24h": -2.4,
+      "price": "$550",
+      "price_change_24h": -0.6,
       "opp": 93,
       "opp_30d": [
         61,
@@ -179,7 +179,7 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-21,2% przez miesiąc — kupujesz taniej niż miesiąc temu"
+            "text": "-21,1% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
@@ -191,7 +191,7 @@
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-21,2%/30d · taniej niż miesiąc temu"
+            "text": "-21,1%/30d · taniej niż miesiąc temu"
           }
         ]
       },
