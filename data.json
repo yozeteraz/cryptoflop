@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-19T13:50:32.521815+00:00",
+  "fetched_at": "2026-12-19T18:05:17.017651+00:00",
   "header_label": "sobota, 19 grudnia",
   "assets": [
     {
       "key": "btc",
       "name": "BTC",
       "sub": "Bitcoin",
-      "price": "$47 233",
-      "price_change_24h": 7.5,
-      "opp": 91,
+      "price": "$46 740",
+      "price_change_24h": 2.2,
+      "opp": 92,
       "opp_30d": [
         95,
         93,
@@ -39,14 +39,14 @@
         97,
         94,
         94,
-        91
+        92
       ],
       "verdict": {
         "decision": "TAK",
         "level": "okazja",
         "word": "AKUMULUJ",
         "sublabel": "okno otwarte od 30 dni — akumuluj wg planu",
-        "opp": 91,
+        "opp": 92,
         "fng": 12,
         "headline": "Rynek od kilku dni jest w strachu i BTC pozostaje tani — okno zakupowe jest otwarte już 30 dni. Dla DCA to dobry okres na zakupy zgodnie z planem, bez pośpiechu i bez zwiększania kwot.",
         "signals": [
@@ -63,7 +63,7 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-23,7% przez miesiąc — kupujesz taniej niż miesiąc temu"
+            "text": "-24,5% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
@@ -75,18 +75,18 @@
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-23,7%/30d · taniej niż miesiąc temu"
+            "text": "-24,5%/30d · taniej niż miesiąc temu"
           }
         ]
       },
       "forecast": {
         "horizon_days": 7,
-        "score_base": 94,
+        "score_base": 93,
         "score_range": [
-          85,
+          84,
           100
         ],
-        "clamped": "hi",
+        "clamped": null,
         "direction": "flat",
         "confidence": "medium",
         "total_delta": -1,
@@ -94,7 +94,7 @@
           {
             "name": "Wolumen",
             "delta": 2,
-            "note": "Ruch w dół bez wolumenu (-30% vs 30d) — słabe potwierdzenie",
+            "note": "Ruch w dół bez wolumenu (-44% vs 30d) — słabe potwierdzenie",
             "structural": false
           },
           {
@@ -122,9 +122,9 @@
       "key": "bnb",
       "name": "BNB",
       "sub": "Binance Coin",
-      "price": "$454",
-      "price_change_24h": 5.9,
-      "opp": 91,
+      "price": "$450",
+      "price_change_24h": 1.6,
+      "opp": 92,
       "opp_30d": [
         96,
         95,
@@ -155,14 +155,14 @@
         98,
         95,
         94,
-        91
+        92
       ],
       "verdict": {
         "decision": "TAK",
         "level": "okazja",
         "word": "AKUMULUJ",
         "sublabel": "okno otwarte od 30 dni — akumuluj wg planu",
-        "opp": 91,
+        "opp": 92,
         "fng": 12,
         "headline": "Rynek od kilku dni jest w strachu i BNB pozostaje tani — okno zakupowe jest otwarte już 30 dni. Dla DCA to dobry okres na zakupy zgodnie z planem, bez pośpiechu i bez zwiększania kwot.",
         "signals": [
@@ -179,7 +179,7 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-21,6% przez miesiąc — kupujesz taniej niż miesiąc temu"
+            "text": "-22,3% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
@@ -191,7 +191,7 @@
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-21,6%/30d · taniej niż miesiąc temu"
+            "text": "-22,3%/30d · taniej niż miesiąc temu"
           }
         ]
       },
@@ -199,18 +199,18 @@
         "horizon_days": 7,
         "score_base": 94,
         "score_range": [
-          83,
-          95
+          85,
+          97
         ],
         "clamped": null,
         "direction": "down",
-        "confidence": "medium",
-        "total_delta": -5,
+        "confidence": "low",
+        "total_delta": -3,
         "rules": [
           {
             "name": "Wolumen",
-            "delta": -2,
-            "note": "Ruch w górę bez wolumenu (-37% vs 30d) — słabe potwierdzenie",
+            "delta": 0,
+            "note": "Ruch w cenie zbyt mały, by oceniać potwierdzenie wolumenem",
             "structural": false
           },
           {
@@ -228,7 +228,7 @@
           {
             "name": "Siła BNB vs BTC",
             "delta": 0,
-            "note": "BNB względem Bitcoina +1,9% w 7d — porusza się z rynkiem",
+            "note": "BNB względem Bitcoina +2,0% w 7d — porusza się z rynkiem",
             "structural": false
           }
         ]
