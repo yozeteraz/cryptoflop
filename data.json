@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-22T05:32:49.723757+00:00",
+  "fetched_at": "2026-12-22T13:29:00.905041+00:00",
   "header_label": "wtorek, 22 grudnia",
   "assets": [
     {
       "key": "btc",
       "name": "BTC",
       "sub": "Bitcoin",
-      "price": "$44 965",
-      "price_change_24h": -1.3,
+      "price": "$45 177",
+      "price_change_24h": 0.4,
       "opp": 93,
       "opp_30d": [
         91,
@@ -63,7 +63,7 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-26,6% przez miesiąc — kupujesz taniej niż miesiąc temu"
+            "text": "-26,1% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
@@ -75,7 +75,7 @@
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-26,6%/30d · taniej niż miesiąc temu"
+            "text": "-26,1%/30d · taniej niż miesiąc temu"
           }
         ]
       },
@@ -94,7 +94,7 @@
           {
             "name": "Wolumen",
             "delta": -2,
-            "note": "Ruch w górę bez wolumenu (-38% vs 30d) — słabe potwierdzenie",
+            "note": "Ruch w górę bez wolumenu (-33% vs 30d) — słabe potwierdzenie",
             "structural": false
           },
           {
@@ -122,8 +122,8 @@
       "key": "bnb",
       "name": "BNB",
       "sub": "Binance Coin",
-      "price": "$439",
-      "price_change_24h": -1.2,
+      "price": "$442",
+      "price_change_24h": 0.8,
       "opp": 92,
       "opp_30d": [
         92,
@@ -179,7 +179,7 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-21,5% przez miesiąc — kupujesz taniej niż miesiąc temu"
+            "text": "-20,9% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
@@ -191,16 +191,16 @@
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-21,5%/30d · taniej niż miesiąc temu"
+            "text": "-20,9%/30d · taniej niż miesiąc temu"
           }
         ]
       },
       "forecast": {
         "horizon_days": 7,
-        "score_base": 89,
+        "score_base": 90,
         "score_range": [
-          82,
-          98
+          83,
+          99
         ],
         "clamped": null,
         "direction": "flat",
@@ -210,7 +210,7 @@
           {
             "name": "Wolumen",
             "delta": -2,
-            "note": "Ruch w górę bez wolumenu (-53% vs 30d) — słabe potwierdzenie",
+            "note": "Ruch w górę bez wolumenu (-51% vs 30d) — słabe potwierdzenie",
             "structural": false
           },
           {
@@ -228,7 +228,7 @@
           {
             "name": "Siła BNB vs BTC",
             "delta": 0,
-            "note": "BNB względem Bitcoina +0,5% w 7d — porusza się z rynkiem",
+            "note": "BNB względem Bitcoina +0,7% w 7d — porusza się z rynkiem",
             "structural": false
           }
         ]
