@@ -1,14 +1,14 @@
 {
-  "fetched_at": "2026-12-23T08:18:48.058387+00:00",
+  "fetched_at": "2026-12-23T16:16:57.609337+00:00",
   "header_label": "środa, 23 grudnia",
   "assets": [
     {
       "key": "btc",
       "name": "BTC",
       "sub": "Bitcoin",
-      "price": "$47 245",
-      "price_change_24h": 5.0,
-      "opp": 92,
+      "price": "$46 662",
+      "price_change_24h": 3.0,
+      "opp": 93,
       "opp_30d": [
         94,
         94,
@@ -39,14 +39,14 @@
         89,
         92,
         93,
-        92
+        93
       ],
       "verdict": {
         "decision": "TAK",
         "level": "okazja",
         "word": "AKUMULUJ",
         "sublabel": "okno otwarte od 30 dni — akumuluj wg planu",
-        "opp": 92,
+        "opp": 93,
         "fng": 10,
         "headline": "Rynek od kilku dni jest w strachu i BTC pozostaje tani — okno zakupowe jest otwarte już 30 dni. Dla DCA to dobry okres na zakupy zgodnie z planem, bez pośpiechu i bez zwiększania kwot.",
         "signals": [
@@ -63,7 +63,7 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-22,8% przez miesiąc — kupujesz taniej niż miesiąc temu"
+            "text": "-23,8% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
@@ -75,7 +75,7 @@
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-22,8%/30d · taniej niż miesiąc temu"
+            "text": "-23,8%/30d · taniej niż miesiąc temu"
           }
         ]
       },
@@ -122,8 +122,8 @@
       "key": "bnb",
       "name": "BNB",
       "sub": "Binance Coin",
-      "price": "$450",
-      "price_change_24h": 2.4,
+      "price": "$449",
+      "price_change_24h": 1.7,
       "opp": 90,
       "opp_30d": [
         95,
@@ -179,7 +179,7 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-19,1% przez miesiąc — kupujesz taniej niż miesiąc temu"
+            "text": "-19,2% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
@@ -191,7 +191,7 @@
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-19,1%/30d · taniej niż miesiąc temu"
+            "text": "-19,2%/30d · taniej niż miesiąc temu"
           }
         ]
       },
@@ -228,7 +228,7 @@
           {
             "name": "Siła BNB vs BTC",
             "delta": 0,
-            "note": "BNB względem Bitcoina -2,5% w 7d — porusza się z rynkiem",
+            "note": "BNB względem Bitcoina -1,5% w 7d — porusza się z rynkiem",
             "structural": false
           }
         ]
