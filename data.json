@@ -1,16 +1,15 @@
 {
-  "fetched_at": "2027-01-01T18:43:04.001100+00:00",
-  "header_label": "piątek, 1 stycznia",
+  "fetched_at": "2027-01-02T00:28:03.630176+00:00",
+  "header_label": "sobota, 2 stycznia",
   "assets": [
     {
       "key": "btc",
       "name": "BTC",
       "sub": "Bitcoin",
-      "price": "$49 049",
-      "price_change_24h": -0.1,
-      "opp": 83,
+      "price": "$46 515",
+      "price_change_24h": -5.8,
+      "opp": 86,
       "opp_30d": [
-        94,
         97,
         96,
         94,
@@ -39,21 +38,22 @@
         89,
         89,
         83,
-        83
+        83,
+        86
       ],
       "verdict": {
         "decision": "TAK",
-        "level": "tak",
-        "word": "KUP",
-        "sublabel": "zwykły dzień DCA",
-        "opp": 83,
-        "fng": 19,
-        "headline": "Zwykły dzień na rynku — ani okazja, ani przegrzanie. Regularna, stała kwota DCA w BTC to tu najlepsza strategia.",
+        "level": "okazja",
+        "word": "OKAZJA",
+        "sublabel": "dobry moment na zakup — rynek w strachu",
+        "opp": 86,
+        "fng": 12,
+        "headline": "Rynek jest w strachu, a BTC jest tańszy niż miesiąc temu — dla strategii stałych zakupów (DCA) to statystycznie lepszy dzień niż zwykle.",
         "signals": [
           {
             "label": "Nastrój rynku",
             "tone": "good",
-            "text": "skrajny strach (19/100) — rynek wyprzedany, historycznie sprzyja dokupowaniu"
+            "text": "skrajny strach (12/100) — rynek wyprzedany, historycznie sprzyja dokupowaniu"
           },
           {
             "label": "Cena vs 3 mies.",
@@ -63,43 +63,38 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-16,7% przez miesiąc — kupujesz taniej niż miesiąc temu"
-          },
-          {
-            "label": "Prognoza 7 dni",
-            "tone": "neutral",
-            "text": "okno zakupowe może się poprawić (pewność: niska) — prognoza okazji, nie ceny"
+            "text": "-12,0% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
           {
             "label": "Nastrój",
             "tone": "good",
-            "text": "skrajny strach · 19/100"
+            "text": "skrajny strach · 12/100"
           },
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-16,7%/30d · taniej niż miesiąc temu"
+            "text": "-12,0%/30d · taniej niż miesiąc temu"
           }
         ]
       },
       "forecast": {
         "horizon_days": 7,
-        "score_base": 82,
+        "score_base": 83,
         "score_range": [
-          78,
-          90
+          82,
+          94
         ],
         "clamped": null,
         "direction": "up",
-        "confidence": "low",
-        "total_delta": 2,
+        "confidence": "medium",
+        "total_delta": 5,
         "rules": [
           {
             "name": "Wolumen",
             "delta": 2,
-            "note": "Ruch w dół bez wolumenu (-53% vs 30d) — słabe potwierdzenie",
+            "note": "Ruch w dół bez wolumenu (-45% vs 30d) — słabe potwierdzenie",
             "structural": false
           },
           {
@@ -110,8 +105,8 @@
           },
           {
             "name": "Momentum",
-            "delta": 0,
-            "note": "Brak wyraźnego streaku cenowego (min. 2 pełne dni)",
+            "delta": 3,
+            "note": "2 dni z rzędu w dół — kontynuacja, rynek tanieje",
             "structural": false
           },
           {
@@ -127,11 +122,10 @@
       "key": "bnb",
       "name": "BNB",
       "sub": "Binance Coin",
-      "price": "$464",
-      "price_change_24h": 0.7,
-      "opp": 85,
+      "price": "$442",
+      "price_change_24h": -4.7,
+      "opp": 88,
       "opp_30d": [
-        95,
         98,
         97,
         94,
@@ -160,21 +154,22 @@
         88,
         89,
         86,
-        85
+        85,
+        88
       ],
       "verdict": {
         "decision": "TAK",
         "level": "okazja",
         "word": "AKUMULUJ",
         "sublabel": "okno otwarte od 30 dni — akumuluj wg planu",
-        "opp": 85,
-        "fng": 19,
+        "opp": 88,
+        "fng": 12,
         "headline": "Rynek od kilku dni jest w strachu i BNB pozostaje tani — okno zakupowe jest otwarte już 30 dni. Dla DCA to dobry okres na zakupy zgodnie z planem, bez pośpiechu i bez zwiększania kwot.",
         "signals": [
           {
             "label": "Nastrój rynku",
             "tone": "good",
-            "text": "skrajny strach (19/100) — rynek wyprzedany, historycznie sprzyja dokupowaniu"
+            "text": "skrajny strach (12/100) — rynek wyprzedany, historycznie sprzyja dokupowaniu"
           },
           {
             "label": "Cena vs 3 mies.",
@@ -184,19 +179,19 @@
           {
             "label": "Trend 30 dni",
             "tone": "good",
-            "text": "-16,9% przez miesiąc — kupujesz taniej niż miesiąc temu"
+            "text": "-14,9% przez miesiąc — kupujesz taniej niż miesiąc temu"
           }
         ],
         "home_signals": [
           {
             "label": "Nastrój",
             "tone": "good",
-            "text": "skrajny strach · 19/100"
+            "text": "skrajny strach · 12/100"
           },
           {
             "label": "Cena",
             "tone": "good",
-            "text": "-16,9%/30d · taniej niż miesiąc temu"
+            "text": "-14,9%/30d · taniej niż miesiąc temu"
           }
         ]
       },
@@ -215,7 +210,7 @@
           {
             "name": "Wolumen",
             "delta": 2,
-            "note": "Ruch w dół bez wolumenu (-33% vs 30d) — słabe potwierdzenie",
+            "note": "Ruch w dół bez wolumenu (-29% vs 30d) — słabe potwierdzenie",
             "structural": false
           },
           {
@@ -233,7 +228,7 @@
           {
             "name": "Siła BNB vs BTC",
             "delta": 0,
-            "note": "BNB względem Bitcoina +0,9% w 7d — porusza się z rynkiem",
+            "note": "BNB względem Bitcoina +0,4% w 7d — porusza się z rynkiem",
             "structural": false
           }
         ]
